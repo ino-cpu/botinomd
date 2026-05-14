@@ -1,0 +1,25 @@
+📄 CARA INSTALASI SCRIPT DI PANEL PTERODACTYL
+1. Persiapan File:
+Pastikan file script sudah dalam bentuk .zip.
+Masuk ke dashboard Panel Pterodactyl kamu.
+
+2. Upload & Ekstrak:
+Klik menu Files di sidebar panel.
+Klik tombol Upload dan pilih file script .zip tadi.
+Setelah selesai upload, klik kanan pada file tersebut lalu pilih Unarchive atau Decompress.
+
+3. Konfigurasi (PENTING):
+Cari file bernama .env atau config.json (atau file settinganmu).
+Masukkan nomor owner, nama bot, dan API key jika ada. Jangan lupa klik Save.
+
+4. Instalasi Module:
+Klik menu Console.
+Biasanya panel akan otomatis menjalankan npm install. Jika tidak, ketik manual: npm install (tunggu sampai selesai).
+
+5. Menjalankan Bot:
+Klik tombol Start di Console.
+Tunggu sampai muncul QR Code di layar console.
+Scan QR Code tersebut menggunakan WhatsApp kamu (Settings > Linked Devices > Link a Device).
+
+6. Selesai!
+Bot akan otomatis standby 24/7 di panel. Jangan klik Stop kecuali mau update script.
